@@ -1,0 +1,46 @@
+name: paper-radar daily
+
+# Copy to .github/workflows/daily.yml in the deployment repository.
+"on":
+  schedule:
+    - cron: "30 0 * * 1" # Mondays at 00:30 UTC
+  workflow_dispatch:
+    inputs:
+      days:
+        description: Lookback days (blank uses config.yaml)
+        type: string
+        default: ""
+      dry_run:
+        description: Generate a report without notifying or publishing state
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+jobs:
+  radar:
+    uses: totok22/paper-radar/.github/workflows/radar-reusable.yml@main
+    with:
+      days: ${{ inputs.days || '' }}
+      dry_run: ${{ inputs.dry_run || false }}
+    secrets:
+      FEISHU_WEBHOOK: ${{ secrets.FEISHU_WEBHOOK }}
+      FEISHU_SECRET: ${{ secrets.FEISHU_SECRET }}
+      LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+      LLM_BASE_URL: ${{ secrets.LLM_BASE_URL }}
+      LLM_MODEL: ${{ secrets.LLM_MODEL }}
+      S2_API_KEY: ${{ secrets.S2_API_KEY }}
+      OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
+      OPENALEX_EMAIL: ${{ secrets.OPENALEX_EMAIL }}
+      EMBED_API_KEY: ${{ secrets.EMBED_API_KEY }}
+      EMBED_BASE_URL: ${{ secrets.EMBED_BASE_URL }}
+      EMBED_MODEL: ${{ secrets.EMBED_MODEL }}
+      UNPAYWALL_EMAIL: ${{ secrets.UNPAYWALL_EMAIL }}
+      CORE_API_KEY: ${{ secrets.CORE_API_KEY }}
+      ZOTERO_ID: ${{ secrets.ZOTERO_ID }}
+      ZOTERO_KEY: ${{ secrets.ZOTERO_KEY }}
+      FEISHU_APP_ID: ${{ secrets.FEISHU_APP_ID }}
+      FEISHU_APP_SECRET: ${{ secrets.FEISHU_APP_SECRET }}
+      FEISHU_RECEIVE_ID: ${{ secrets.FEISHU_RECEIVE_ID }}
+      FEISHU_RECEIVE_ID_TYPE: ${{ secrets.FEISHU_RECEIVE_ID_TYPE }}
