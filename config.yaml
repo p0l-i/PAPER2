@@ -533,6 +533,8 @@ zotero:
   enabled: true
   library_type: group
   manifest_path: data/zotero_manifest.json
+  local_source: sqlite
+  db_path: 'C:/Users/Hi/Zotero default/zotero.sqlite'
   manifest:
     enabled: true
 

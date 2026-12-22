@@ -1,1 +1,192 @@
-{"schema": 1, "records": [], "seeds": {}}
+{
+  "generated_at": "2026-12-22T10:38:10.695074+00:00",
+  "negative_seeds": {},
+  "records": [
+    {
+      "arxiv_id": "1604.07446",
+      "doi": "10.48550/arxiv.1604.07446",
+      "title_hash": "7be53d6e7a1f8572a5f7894c9992383443a173826587c7d8515e45cd9a717963"
+    },
+    {
+      "arxiv_id": "2305.00676",
+      "doi": "10.1109/lra.2023.3318190",
+      "title_hash": "b8ca2e60e4695eac6e2e90ff870677c65daf03a457aa9e95ea3ee5d0dc314803"
+    },
+    {
+      "arxiv_id": "2310.03026",
+      "doi": "10.48550/arxiv.2310.03026",
+      "title_hash": "1633fbc5bcb7b6607173de33a841353af7451e8ed884b0820cdb8ea719458d9a"
+    },
+    {
+      "arxiv_id": "2504.11514",
+      "title_hash": "d66b11ad8f6cf0457b6e85fe0fd1a45ec77bd43956afd4f5047b35b1bd35f554"
+    },
+    {
+      "arxiv_id": "2601.08434",
+      "doi": "10.48550/arxiv.2601.08434",
+      "title_hash": "fac1081350c695575ffc7c0caf5bd6936e34fa3c8fdf274a2a505e5f1696e8ef"
+    },
+    {
+      "arxiv_id": "2603.20525",
+      "doi": "10.48550/arxiv.2603.20525",
+      "title_hash": "dccc86b4458bf975932000c4137527d11dc61a92347e99bc864f357797d7c40b"
+    },
+    {
+      "arxiv_id": "2606.03159",
+      "doi": "10.48550/arxiv.2606.03159",
+      "title_hash": "5ed1019ff5f8990538bec5e5e9690474029d73144d5e4f3bd98f689b2cb33303"
+    },
+    {
+      "arxiv_id": "2607.05180",
+      "doi": "10.48550/arxiv.2607.05180",
+      "title_hash": "01621b778fd93f90249addd2cef7b7e0b989aa5fba1b024a4ceb772c024e3b3e"
+    },
+    {
+      "arxiv_id": "2608.06154",
+      "doi": "10.48550/arxiv.2608.06154",
+      "title_hash": "9c0f00886863aff89ec2877355bcff42b6da4b1f57fb452bb97aaf13bb0ce943"
+    },
+    {
+      "arxiv_id": "2610.30994",
+      "doi": "10.48550/arxiv.2610.30994",
+      "title_hash": "670d850d80858c487c9efafd8114ebb62dbb264ce450d2e10f28f9bcd71ee392"
+    },
+    {
+      "arxiv_id": "2611.26242",
+      "doi": "10.48550/arxiv.2611.26242",
+      "title_hash": "b9df0e4739c70b324e093e100688f127e2ccfc843c89d58c86a021e7f65b420d"
+    },
+    {
+      "doi": "10.1002/rob.70154",
+      "title_hash": "ccaf381b14f7f2b0384dc1f27993ae7797202724bac4b7675fcbb808939a43c7"
+    },
+    {
+      "doi": "10.1016/j.arcontrol.2023.100910",
+      "title_hash": "19e9fd788d5d9681c6b07830073932e189cc4d77f32274aabd663d08ff3c8ed8"
+    },
+    {
+      "doi": "10.1016/j.physa.2026.132248",
+      "title_hash": "17a71c303590dd0c4b94fbc14146b5a30fb75ec697435034f4370a5f01987994"
+    },
+    {
+      "doi": "10.1016/j.trc.2025.105487",
+      "title_hash": "c971c15da51de3ee903a311c42cf8c70d7e928cc4165912ab4bc45e3f81ea63b"
+    },
+    {
+      "doi": "10.1016/j.trc.2026.105767",
+      "title_hash": "fef2eaa46f525ebe0de40c4d4f8ef8d721e2cb5b317adaba81a40914b0fda8b7"
+    },
+    {
+      "doi": "10.1109/iccvw69036.2025.00476",
+      "title_hash": "41d6969d04c36b6b4d10bede155799ac517c6172845b8def16581a58fc75a90c"
+    },
+    {
+      "doi": "10.1109/icra55743.2025.11128031",
+      "title_hash": "863317a6706c54a03f27d63f10aaad6e65e57ad4ed86ec6e13fd03d8d31b6648"
+    },
+    {
+      "doi": "10.1109/icra55743.2025.11128264",
+      "title_hash": "a6d1e3f03c625a6f0d2f961f9e1eea4285d57743d31508c7d9cbb463c9e7a275"
+    },
+    {
+      "doi": "10.1109/itsc60802.2025.11423725",
+      "title_hash": "3a50cdc65334a31ecb458b897bf195a74bf7c50f36083b9f91b56dab2293c8d1"
+    },
+    {
+      "doi": "10.1109/iv55156.2024.10588747",
+      "title_hash": "de846c48587c6ba57cbff797f5e001405ceb7f59fdef828358135002331980eb"
+    },
+    {
+      "doi": "10.1109/iv64158.2025.11097818",
+      "title_hash": "528de7cf113946c637105de0fecb07c79c6400d4cc335e84abb318f82ab5b4e8"
+    },
+    {
+      "doi": "10.1109/jiot.2025.3543593",
+      "title_hash": "b61d66e62e1baa665350d8d4e39a3c830753874404754ca5dbebf99b7652c539"
+    },
+    {
+      "doi": "10.1109/lra.2026.3662644",
+      "title_hash": "d2c0c70d8a1bb500a7ac1328391aa7d09ade319b0b4b46e4d20151ea1ec7c694"
+    },
+    {
+      "doi": "10.1109/lra.2026.3760719",
+      "title_hash": "03041431adfc17c01cd470e9316c632c3df9babdff39d3a47e0a2d1b605cec40"
+    },
+    {
+      "doi": "10.1109/tcst.2023.3291570",
+      "title_hash": "8e8e63cc6df3299b96a0c992349330f0e84bf4b72e6f3ad644319f6533066783"
+    },
+    {
+      "doi": "10.1109/tcst.2024.3437163",
+      "title_hash": "7f1390da17f810dc58505113d2fbcebb29b324390b4a0967085273981219af58"
+    },
+    {
+      "doi": "10.1109/tfr.2024.3497925",
+      "title_hash": "2608d0427de955eb2bf9d041e9e673989915012a1637c6134077a16b1ae2fc86"
+    },
+    {
+      "doi": "10.1109/tits.2024.3520520",
+      "title_hash": "bb958b20b2067dc603941eeff18a75aab28a8f2155b0c627c400a3a373a51523"
+    },
+    {
+      "doi": "10.1109/tiv.2024.3402136",
+      "title_hash": "a33e6afd4549ac556ae935fdc4f95b0757d4813fc9d62a1d91a5a20115c77899"
+    },
+    {
+      "doi": "10.1109/tro.2024.3475212",
+      "title_hash": "057f542ba841d70a133fb730b0c2277a6df8678dde702ededcbbe095e53da9e2"
+    },
+    {
+      "doi": "10.1109/tvt.2021.3114088",
+      "title_hash": "24c78a0e4b73e2042e15534a3f432b4ec612f284625d00f24ced734c42d7f122"
+    },
+    {
+      "doi": "10.1109/tvt.2026.3750255",
+      "title_hash": "1bebf2141a6bdeaffbbd77f92aa3746d2c229aabdd4988105f6250ef82cfa5ee"
+    },
+    {
+      "doi": "10.1145/3838726",
+      "title_hash": "3d577aab517de747e53c50c89932d652c1acd9c1c9a8998a5656ebd047f8772e"
+    },
+    {
+      "doi": "10.12382/bgxb.2026.0425",
+      "title_hash": "7b4974207a7f5a471347c84569b5dda3f30742737a3e247032cf020368de5c71"
+    },
+    {
+      "doi": "10.15607/rss.2024.xx.022",
+      "title_hash": "35e318741a9ec292ff7f107e4d97421cc96601730a731c5aa36730f909423775"
+    },
+    {
+      "doi": "10.15918/j.tbit1001-0645.2019.09.009",
+      "title_hash": "01b1fea1c37cb043a6569f44f08c6d62efec917ebafed6b09f662b1ef366bac4"
+    },
+    {
+      "doi": "10.15918/j.tbit1001-0645.2020.144",
+      "title_hash": "87011628d7b28d9d6cfa23f31203b70fd3cdcfe41a3149e3aae4178042894ac7"
+    },
+    {
+      "doi": "10.19562/j.chinasae.qcgc.2024.10.008",
+      "title_hash": "257cfbce9e34ba7171ff7b3c4f379a955e2fa3ac4f0f4cc42e9764605f2ec651"
+    },
+    {
+      "doi": "10.19721/j.cnki.1001-7372.2024.03.007",
+      "title_hash": "958c5f5491bdc6f9ca694f8307be725ba715d24d5889b18e06574907af8e1d21"
+    },
+    {
+      "doi": "10.26599/jicv.2026.9210120",
+      "title_hash": "8609565c808f6ae24fbc68f5e4e85b2f55d9342c6e51c5f23a9eeb87e5204ce0"
+    },
+    {
+      "doi": "10.3901/jme.2024.10.399",
+      "title_hash": "b9ce45a557ad8a978991508a9db8c6d390f3cba9944d7e79747ebb70262daedb"
+    },
+    {
+      "title_hash": "58d5b4793a1dbcc7cea71947434d6adf8020caa62b1c4c81ade3e5ec9ea3b9cb"
+    },
+    {
+      "title_hash": "b1fc58c75e3bdaca78d90bd9124e03ad7432c2e82d8d1a9282a15a5c0fe26285"
+    }
+  ],
+  "schema": 1,
+  "seeds": {}
+}
